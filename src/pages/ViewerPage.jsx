@@ -33,7 +33,7 @@ import {
 
 const API_URL =
   import.meta.env.VITE_DATA_API_URL ||
-  'http://localhost:8888/supabase-data';
+  'https://asg-b2.onrender.com/supabase-data';
 
 
 const DEFAULT_ROUND =
