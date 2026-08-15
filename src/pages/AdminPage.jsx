@@ -13,7 +13,7 @@ import {
 
 const API_URL =
   import.meta.env.VITE_UPLOAD_API_URL ||
-  'http://localhost:8888/upload-supabase';
+  'https://asg-b2.onrender.com/upload-supabase';
 
 const ROUNDS = [
   '로벤저스 직급전',
